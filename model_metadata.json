@@ -1,0 +1,15 @@
+{
+  "features": [
+    "episodes",
+    "scored_by",
+    "popularity",
+    "genres_count",
+    "has_drama",
+    "has_action",
+    "has_comedy"
+  ],
+  "accuracy": 0.8854166666666666,
+  "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+  "training_date": "2025-09-02T15:51:05.064121",
+  "dataset_size": 486
+}
